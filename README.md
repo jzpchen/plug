@@ -2,6 +2,8 @@
 
 3D-printable single-piece flat-top cap (`Ø48 mm` + `5.0 mm` flat cable collar) designed to cover a bathroom vanity faucet hole (`~35 mm` / `1-3/8"`) while routing an existing `~8.5 mm` cable bent along the countertop — **no unplugging or rethreading required**, **zero supports** on a **Bambu Lab A1**.
 
+> **Design Options & Tradeoffs:** See **[`LOCKING_OPTIONS.md`](LOCKING_OPTIONS.md)** for all **4 under-sink locking recommendations** with illustrated diagrams (plus the offline interactive visualizer in [`docs/locking_options_interactive.html`](docs/locking_options_interactive.html)).
+
 ## Recommended: Option #1 — C-Slotted Faucet Clamp (100% Mechanical Hold)
 
 Clamps the vanity solidly between the flat-top cap above and an open 3-wing C-nut underneath (just like a real bathroom faucet), using coarse `3.6 mm` pitch `45°` 3D-printed threads — **zero metal hardware, zero supports, auto-fits `~14–40 mm` thick vanities**.
